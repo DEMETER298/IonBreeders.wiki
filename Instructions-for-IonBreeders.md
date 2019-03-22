@@ -1,20 +1,29 @@
-### IonBreeders
+# IonBreeders
 Genotyping and genomic selection plugins for the Ion Torrent NGS platform.
 
-ABH
-IMPUTATION
-GENOMIC SELECTION
 
-1. Installation Instructions
 
-Download plugins 
-The three plugins of IonBreeders are provided as a zipped package containing files from the Latest Release project page on Github. The file name will be of the format IonBreeders_ABH.zip, IonBreeders_Imputation.zip and IonBreeders_GenomicSelection.zip.
+### ABH
+### IMPUTATION
+### GENOMIC SELECTION
 
-Install
+
+
+# 1. Installation Instructions
+
+## Download plugins
+ 
+The three plugins of IonBreeders are provided as a zipped package containing files from the Latest Release project page on Github. 
+
+The file name will be of the format IonBreeders_ABH.zip, IonBreeders_Imputation.zip and IonBreeders_GenomicSelection.zip.
+
+## Install
+
 Automatic installation from the Torrent Browser Plugin
 
 Follow these steps for automatic installation of a plugin from the Torrent Browser:
 1.	In your Torrent Browser, click the gear menu (near the top right) and select Plugins
+
   
 2.	In the Plugins tab, click the Install or Upgrade Plugin button: 
  
@@ -24,14 +33,20 @@ Follow these steps for automatic installation of a plugin from the Torrent Brows
 
 
 
-2. Plugin manuals
+# 2. Plugin manuals
 
-2.1 ABH plugin
-2-1-1 Function
+## 2.1 ABH plugin
+
+### 2-1-1 Function
+
 (1) Output of specified sample data: only the data of the target sample selected on this plugin setting screen are extracted from the samples at the corresponding sequencing run.
+
 (2) Collation with genotypes of parents: the genotype of each sample is compared with those of its parents and is expressed as father-derived homozygous (A), maternal-derived homozygous (B), hetero (H), or missing (-).
+
 (3) Collation with genotypes of the reference genome: the genotype of each sample is compared with a specified reference genome in VariantCaller and is expressed as reference-type homozygous (A), variant homozygous (B), hetero (H), and missing (-).
+
 (4) Conversion of file format: The following three kinds of files are output.
+
 1. Correspondence table of barcodes and sample names 
 2. CSV file with markers as rows and samples as columns
 3. CSV file with columns as rows and samples as marker
@@ -101,8 +116,8 @@ The genotype is expressed as reference-type homozygous (Absent), variant homozyg
 
 
 
-2-2 IMPUTATION plugin
-2-2-1 Function
+## 2-2 IMPUTATION plugin
+### 2-2-1 Function
 (1)	Remove non-informative markers, including markers with high missing rates, segregation-distorted markers, and integration of linked markers.
 (2)	Remove hetero outputs derived from mis-mapping.
 (3)	Impute missing genotypes using neighboring genotypes and the genetic distance of each marker.
@@ -133,13 +148,18 @@ Output of genotype image : An image of the genotype before and after imputation 
 Output file name prefix: Enter the desired file name.
 
 Imputation methods:
+
 imp: a single random imputation is performed using sim.geno.
+
 argmax: for each individual, the most probable sequence of genotypes is determined given the observed data (via argmax.geno).
+
 maxmarginal: the conditional genotype probabilities are calculated with calc.genoprob, and the most probable genotype is determined for each marker. This is taken as the imputed genotype if the probability is greater than min.prob; otherwise it is considered as a missing genotype.
+
 no_dbl_XO: non-recombinant intervals are filled in; recombinant intervals are left missing.
 (ex: A---A---H---H---A → AAAAA---HHHHH---A).
 
 [reference]
+
 Broman, K. W. and Sen, S. (2009) A guide to QTL mapping with R/qtl.
 
 
@@ -155,8 +175,8 @@ marker names for MAPMAKER: Genotype data for MapMaker format. Owing to the limit
 genotype image: Image file of the genotype before and after imputation is output.
 output sample list: List of sample names
 
-2-3 GENOMIC SELECTION plugin
-2-3-1 Function
+## 2-3 GENOMIC SELECTION plugin
+### 2-3-1 Function
 (1)	Remove non-informative markers such as those with high missing rates and low allele frequencies. Missing genotype are input as the mean value of each marker.
 (2)	Predict genetic values from the genotype data by constructing a GS model from the phenotyped and genotyped training population.
 
@@ -190,36 +210,52 @@ Add text at the beginning of the output file name: Enter the desired file name.
 When execution is completed, the following items are displayed on the screen.
  
 input files
+
 training_genotype.csv: input training genotype file
+
 phenotype_training.csv: input training phenotype file
+
 target_genotype.csv: input genotype file for genetic prediction
+
 Training data (phenotype, tab-delimited): list of phenotypes of the training data.
 
- [Results] 
+[Results] 
+
 rice_rootpheno_1_out.csv: output predicted value (CSV file) shown below.
  
 
 
-GS METHODS
+**GS METHODS**
+
 RR-BLUP:
 We recommend this method when the trait is controlled by several QTLs with additive effects.
+
 RKHS:
 We recommend this method when the trait is controlled by several QTLs with additive and non-additive (e.g., epistatic) effects.
+
 LASSO:
 We recommend this method when the trait is controlled by only a few or a small number of QTLs with additive effects.
+
 LM:
 We recommend this method when the trait is controlled by a small number of KNOWN QTLs with additive effects.
+
 LM with Interaction:
 We recommend this method when the trait is controlled by a small number of known QTLs with interaction effects.
 
 (4)	Output contents
+
 When execution is completed, the following items are displayed on the screen.
  
 
 
 
-Reference
-Ogiso-Tanaka, Yabe and Tanaka (2019) 
-IonBreeders: semi-automated bioinformatics plugins toward genomics-assisted breeding.
+***
+
+### Reference
+
+Ogiso-Tanaka E, Yabe S and Tanaka T (2019)
+
+ **IonBreeders: semi-automated bioinformatics plugins toward genomics-assisted breeding.**
+
 
 
