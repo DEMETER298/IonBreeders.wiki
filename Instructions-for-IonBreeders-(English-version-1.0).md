@@ -24,6 +24,7 @@ Automatic installation from the Torrent Browser Plugin
 Follow these steps for automatic installation of a plugin from the Torrent Browser:
 1.	In your Torrent Browser, click the gear menu (near the top right) and select Plugins
 
+![1](https://user-images.githubusercontent.com/40309394/54818632-14aee380-4cdd-11e9-845c-7c7d8ac95a1f.png)
   
 2.	In the Plugins tab, click the Install or Upgrade Plugin button: 
  
