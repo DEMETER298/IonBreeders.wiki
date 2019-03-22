@@ -1,9 +1,4 @@
-Supplementary Information
-
-
-Instructions for IonBreeders in the IonBreeders wiki
-
-IonBreeders
+### IonBreeders
 Genotyping and genomic selection plugins for the Ion Torrent NGS platform.
 
 ABH
