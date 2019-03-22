@@ -3,10 +3,6 @@ Genotyping and genomic selection plugins for the Ion Torrent NGS platform.
 
 
 
-### ABH
-### IMPUTATION
-### GENOMIC SELECTION
-
 
 
 # 1. Installation Instructions
@@ -27,10 +23,12 @@ Follow these steps for automatic installation of a plugin from the Torrent Brows
 ![1](https://user-images.githubusercontent.com/40309394/54818632-14aee380-4cdd-11e9-845c-7c7d8ac95a1f.png)
   
 2.	In the Plugins tab, click the Install or Upgrade Plugin button: 
- 
+
+![2](https://user-images.githubusercontent.com/40309394/54819228-8fc4c980-4cde-11e9-92ba-1d4b64e70e64.png) 
+
 3.	In the Install or Upgrade Plugin tab, select downloaded zip file, and click Upload and Install.  
  
-
+![3](https://user-images.githubusercontent.com/40309394/54819317-e29e8100-4cde-11e9-91a8-3873b1263a93.png)
 
 
 
@@ -49,12 +47,15 @@ Follow these steps for automatic installation of a plugin from the Torrent Brows
 (4) Conversion of file format: The following three kinds of files are output.
 
 1. Correspondence table of barcodes and sample names 
+
 2. CSV file with markers as rows and samples as columns
+
 3. CSV file with columns as rows and samples as marker
+
 4. R/qtl package input file (only ABH output)
 
 
-2-1-2 Input file:
+### 2-1-2 Input file:
 Prepare the genotype data of the parents as a tab-delimited text file (save as .vcf) in the following format. The chromosome name and physical location must match those of the reference and HotSpot used in the VariantCaller plugin.
 
 
@@ -64,8 +65,10 @@ Prepare the genotype data of the parents as a tab-delimited text file (save as .
 
 
 
-2-1-3 Execution:
+### 2-1-3 Execution:
+
 (1) Execute the VairantCaller plugin with the HotSpot specified on the corresponding run report.
+
 (2) When the VariantCaller plugin is completed, record the serial number (arrow).
 
 
@@ -78,12 +81,18 @@ Prepare the genotype data of the parents as a tab-delimited text file (save as .
 (4) From the list of plugins, click IonBreeders_ABH.
  
 (5) Set each item on the screen as follows:
+
 Samples: A list of barcode names and sample names of the samples analyzed in the run is displayed.
+
 Selected: A list of the selected barcode and sample names is displayed. Select a line in the Samples column and click the “add sample” button to add a new sample.
+
 VariantCaller ID: Enter the serial number of the VariantCaller plugin execution result confirmed in (2) above.
+
 No parent genotype available: Select if you do not have parent genotype data. Reference-based genotype is output in its place.
 Select father genotype file: Select the father genotype file.
+
 Select mother genotype file: Select the mother's genotype file.
+
 Output file name prefix: Enter the desired file name.
 
 
@@ -97,6 +106,7 @@ Output file name prefix: Enter the desired file name.
 
 (6) Output contents
 When execution is completed, the following items are displayed on the screen.
+
 The output when parent data is input (ABH format) appears as shown below.
  
 ABH (markers in rows/samples in columns): the CSV output file can be opened in Excel as shown below.
