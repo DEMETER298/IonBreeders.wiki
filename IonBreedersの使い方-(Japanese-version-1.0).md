@@ -45,77 +45,67 @@ Torrentブラウザからプラグインを自動でインストールするス�
 
 (4) 遺伝子型ファイルのフォーマット変換: 以下の種類の形式に対応しています。
 
-1. バーコードとサンプル名の対応
+1. バーコードとサンプル名の対応(Excelで開くことができます）
 
-2. マーカー名が
+2. マーカー名が行、サンプル名が列のcsvファイルを出力します。(Excelで開くことができます）
 
-3. CSV file with columns as rows and samples as marker
+3. マーカー名が列、サンプル名が行のcsvファイルを出力します。(Excelで開くことができます）
 
-4. R/qtl package input file (only ABH output)
-
-
-### 2-1-2 Input file:
-Prepare the genotype data of the parents as a tab-delimited text file (save as .vcf) in the following format. The chromosome name and physical location must match those of the reference and HotSpot used in the VariantCaller plugin.
-
-![genotype_mother](https://user-images.githubusercontent.com/40309394/54862344-d406a700-4d7c-11e9-9f5a-72aaae15a94b.png) mother genotype (mother_input.txt)
-
-![genotype_father](https://user-images.githubusercontent.com/40309394/54862345-d6690100-4d7c-11e9-9f32-83b076fd7dd9.png) father genotype (father_input.txt)
-
-     ![hotspot_example](https://user-images.githubusercontent.com/40309394/54862343-d10bb680-4d7c-11e9-95ab-408985079718.png)
- HotSpot file for VariantCaller plugin (Hotspot.vcf)
+4. R/qtlの入力形式のcsvファイルを出力します。 (両親の遺伝子型情報が与えられた場合のABH出力時のみ出力されます)
 
 
+### 2-1-2 入力ファイル
+以下に示すように、タブ区切りのテキスト形式で遺伝子型情報(マーカー情報)を準備してください。遺伝子型情報の多型は、多型検出プラグイン(VariantCallerプラグイン)で使用したHotSpotファイル(.vcf)に指定された多型情報（染色体番号および位置情報）と一致している必要があります。
+
+![genotype_mother](https://user-images.githubusercontent.com/40309394/54862344-d406a700-4d7c-11e9-9f5a-72aaae15a94b.png) 母親の遺伝子型ファイルの例 (mother_input.txt)
+
+![genotype_father](https://user-images.githubusercontent.com/40309394/54862345-d6690100-4d7c-11e9-9f32-83b076fd7dd9.png) 父親の遺伝子型ファイルの例 (father_input.txt)
+
+![hotspot_example](https://user-images.githubusercontent.com/40309394/54862343-d10bb680-4d7c-11e9-95ab-408985079718.png)
+VariantCallerプラグインで指定したHospotファイルの例 (Hotspot.vcf)
 
 
 
-### 2-1-3 Execution:
-
-(1) Execute the VairantCaller plugin with the HotSpot specified on the corresponding run report.
 
 
+### 2-1-3 IonBreeders ABHプラグインの実行
 
-(2) When the VariantCaller plugin is completed, record the serial number (arrow).
+(1) あらかじめVairantCallerプラグインを用いて、ターゲットとなる多型サイト（HotSpotで指定）の多型解析を実行します。
 
+(2) VariantCallerプラグインの実行が完了したら、解析結果に表示されるシリアル番号を記録してください.
 
 　　　　　![5](https://user-images.githubusercontent.com/40309394/54862394-660eaf80-4d7d-11e9-837d-cdcaae078024.png)
  
-
-(3) Click the **`Select Plugins To Run`** button on the top of the Torrent Browser report screen.
+(3)  Torrentブラウザの上部にある**`Select Plugins To Run`** ボタンをクリックしてください。
 
 　　　　![6](https://user-images.githubusercontent.com/40309394/54862396-68710980-4d7d-11e9-8b1c-60a429933818.png)
 
-(4) From the list of plugins, click **IonBreeders_ABH**.
+(4) プラグインのリストから **IonBreeders_ABH**を選んでクリックしてください。
 
 ![image](https://user-images.githubusercontent.com/40309394/54862504-6f991700-4d7f-11e9-9eb3-f1562a19bcc6.png)
 
-(5) Set each item on the screen as follows:
+(5) 解析画面から以下の項目を設定してください
 
-`Samples`: A list of barcode names and sample names of the samples analyzed in the run is displayed.
+`Samples`:VariantCaller(シリアル番号により指定した結果)で解析したサンプル名とバーコード名が表示されます。
 
-`Selected`: A list of the selected barcode and sample names is displayed. Select a line in the Samples column and click the “add sample” button to add a new sample.
+`Selected`: 遺伝子型を出力したいサンプルをSamplesから選び`add sample`ボタンをクリックすることで指定します。
 
-`VariantCaller ID`: Enter the serial number of the VariantCaller plugin execution result confirmed in (2) above.
+`VariantCaller ID`: 遺伝子型を出力したいVariantCallerプラグインによる多型解析結果のシリアル番号を入力します。シリアル番号については(2)を参照のこと。
 
-`No parent genotype available`: Select if you do not have parent genotype data. Reference-based genotype is output in its place.
-`Select father genotype file`: Select the father genotype file.
+`No parent genotype available`: 両親の遺伝子型の情報が無い場合や、参照配列との比較を目的とする場合に指定することで、参照配列を元に遺伝子型を出力します。
 
-`Select mother genotype file`: Select the mother's genotype file.
+`Select father genotype file`: 父親の遺伝子型ファイルを指定します。
 
-`Output file name prefix`: Enter the desired file name.
+`Select mother genotype file`: 母親の遺伝子型ファイルを指定します。
 
-
-
+`Output file name prefix`: 出力するファイルの名前を指定します。
 
 
 
+(6) 出力ファイルの内容
+実行が完了すると、以下の項目が画面に出力されます。
 
-
-
-
-(6) Output contents
-When execution is completed, the following items are displayed on the screen.
-
-* The output when parent data is input (ABH format) appears as shown below.
+* ABH形式による出力
 
 ![7](https://user-images.githubusercontent.com/40309394/54862520-a8d18700-4d7f-11e9-877e-2e395f9d8e12.png)
 
