@@ -58,9 +58,9 @@ Follow these steps for automatic installation of a plugin from the Torrent Brows
 ### 2-1-2 Input file:
 Prepare the genotype data of the parents as a tab-delimited text file (save as .vcf) in the following format. The chromosome name and physical location must match those of the reference and HotSpot used in the VariantCaller plugin.
 
-     ![genotype_mother](https://user-images.githubusercontent.com/40309394/54862344-d406a700-4d7c-11e9-9f5a-72aaae15a94b.png) mother genotype (mother_input.txt)
+![genotype_mother](https://user-images.githubusercontent.com/40309394/54862344-d406a700-4d7c-11e9-9f5a-72aaae15a94b.png) mother genotype (mother_input.txt)
 
-     ![genotype_father](https://user-images.githubusercontent.com/40309394/54862345-d6690100-4d7c-11e9-9f32-83b076fd7dd9.png) father genotype (father_input.txt)
+![genotype_father](https://user-images.githubusercontent.com/40309394/54862345-d6690100-4d7c-11e9-9f32-83b076fd7dd9.png) father genotype (father_input.txt)
 
      ![hotspot_example](https://user-images.githubusercontent.com/40309394/54862343-d10bb680-4d7c-11e9-95ab-408985079718.png)
  HotSpot file for VariantCaller plugin (Hotspot.vcf)
@@ -87,7 +87,7 @@ Prepare the genotype data of the parents as a tab-delimited text file (save as .
 
 (4) From the list of plugins, click **IonBreeders_ABH**.
 
-![IonBreeders_ABH](https://user-images.githubusercontent.com/40309394/54862430-1086d280-4d7e-11e9-9ebf-6f513ede3aac.png)
+![image](https://user-images.githubusercontent.com/40309394/54862479-e8e43a00-4d7e-11e9-9404-a630b29f10fb.png)
 
 (5) Set each item on the screen as follows:
 
@@ -97,12 +97,12 @@ Prepare the genotype data of the parents as a tab-delimited text file (save as .
 
 `VariantCaller ID`: Enter the serial number of the VariantCaller plugin execution result confirmed in (2) above.
 
-No parent genotype available: Select if you do not have parent genotype data. Reference-based genotype is output in its place.
-Select father genotype file: Select the father genotype file.
+`No parent genotype available`: Select if you do not have parent genotype data. Reference-based genotype is output in its place.
+`Select father genotype file`: Select the father genotype file.
 
-Select mother genotype file: Select the mother's genotype file.
+`Select mother genotype file`: Select the mother's genotype file.
 
-Output file name prefix: Enter the desired file name.
+`Output file name prefix`: Enter the desired file name.
 
 
 
@@ -117,15 +117,15 @@ Output file name prefix: Enter the desired file name.
 When execution is completed, the following items are displayed on the screen.
 
 The output when parent data is input (ABH format) appears as shown below.
- 
-ABH (markers in rows/samples in columns): the CSV output file can be opened in Excel as shown below.
- 
 
-ABH (R/qtl): the CSV output file can be opened in Excel as shown below.
+![image](https://user-images.githubusercontent.com/40309394/54862473-e2ee5900-4d7e-11e9-8353-b2f90270ad02.png)
+
+`ABH (markers in rows/samples in columns)`: the CSV output file can be opened in Excel as shown below.
+ 
+`ABH (R/qtl)`: the CSV output file can be opened in Excel as shown below.
+
 The letters are removed from sample name so that each sample is identified only by unique numbers. 
  
-
-
 
 The output when no parent data are input (reference-based format) appears as shown below:
  
