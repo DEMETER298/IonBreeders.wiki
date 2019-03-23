@@ -164,7 +164,7 @@ NoCall_X indicate that despite aligning X reads at the site, no variant could be
 
 (4)	Output the image of the genotype before and after imputation.
 
-2-2-2 Input file:
+### 2-2-2 Input file
 
 (1)	Prepare the genotype data of each sample in CSV format as follows; alternatively, the CSV 
 output file (ABH R/qtl) of the ABH plugin can be used.
@@ -173,7 +173,7 @@ output file (ABH R/qtl) of the ABH plugin can be used.
 The genetic distance can be an estimated value.
  
 
-2-2-3 Execution:
+### 2-2-3 Execution
 
 (1)	From the list of plugins, click IonBreeders_Imputation.
 
@@ -181,25 +181,25 @@ The genetic distance can be an estimated value.
 
 ![image](https://user-images.githubusercontent.com/40309394/54862886-68283c80-4d84-11e9-90c5-c57cb4c92167.png)
  
-Exclude markers with a uniform genotype for all samples.
+* Exclude markers with a uniform genotype for all samples.
 
-Exclude markers with a genotyping rate < X% (Enter a value between 0 to 100 as X) 
+* Exclude markers with a genotyping rate < X% (Enter a value between 0 to 100 as X) 
 
-Exclude samples with less than X% of markers genotyped (Enter a value between 0 and 100 as X)
+* Exclude samples with less than X% of markers genotyped (Enter a value between 0 and 100 as X)
 
-If more than X% of samples were genotyped, remove the perfectly correlated markers retaining one representative (enter a value between 0 and 100 as X; the default is 70%).
+* If more than X% of samples were genotyped, remove the perfectly correlated markers retaining one representative (enter a value between 0 and 100 as X; the default is 70%).
 
-Exclude markers showing a distorted segregation rate with a p-value lower than X (enter a value between 0.0 and 1.0 as X; the default is 0.0000000001).
+* Exclude markers showing a distorted segregation rate with a p-value lower than X (enter a value between 0.0 and 1.0 as X; the default is 0.0000000001).
 
-Exclude markers with a ratio of Hetero calls greater than X% (enter a value between 0 and 100 as X; the default is 50%).
+* Exclude markers with a ratio of Hetero calls greater than X% (enter a value between 0 and 100 as X; the default is 50%).
 Impute the genotype based on the selected genetic distance method among four options: imp, argmax, maxmarginal ,or no_dbl_XO (see below for detailed descriptions). 
 
- “2nd imputation” can only be selected when maxmarginal is selected as the genetic distance method. Remove suspicious genotypes by maxmarginal and impute the genotype by argmax. Note that this method is only appropriate for practical breeding purposes and is not recommended for research use.
+*  `2nd imputation` can only be selected when maxmarginal is selected as the genetic distance method. Remove suspicious genotypes by maxmarginal and impute the genotype by argmax. Note that this method is only appropriate for practical breeding purposes and is not recommended for research use.
 
-Output of genotype image : An image of the genotype before and after imputation is output.
+* `Output of genotype image` : An image of the genotype before and after imputation is output.
 Output file name prefix: Enter the desired file name.
 
-Imputation methods:
+**Imputation methods:**
 
 `imp`: a single random imputation is performed using sim.geno.
 
@@ -210,15 +210,15 @@ Imputation methods:
 `no_dbl_XO`: non-recombinant intervals are filled in; recombinant intervals are left missing.
 (ex: A---A---H---H---A → AAAAA---HHHHH---A).
 
-[citation for imputation methods]
 
-Broman, K. W. and Sen, S. (2009) A guide to QTL mapping with R/qtl.
 
 
 (3)	Output contents
 
 When execution is completed, the following items are displayed on the screen.
  
+![image](https://user-images.githubusercontent.com/40309394/54862934-395e9600-4d85-11e9-877f-e940bf2720f9.png)
+
 `genotype data before excluding perfectly correlated markers`: Genotype file entered in the plugin screen.
 
 `input file`: Genotype file with perfectly lined markers removed.
@@ -329,11 +329,13 @@ When execution is completed, the following items are displayed on the screen.
 
 ***
 
-### Reference
+### Citation for IonBreeders
 
-Ogiso-Tanaka E, Yabe S and Tanaka T (2019)
-
- **IonBreeders: semi-automated bioinformatics plugins toward genomics-assisted breeding.**
+Ogiso-Tanaka E, Yabe S and Tanaka T (2019) **IonBreeders: semi-automated bioinformatics plugins toward genomics-assisted breeding.**
 
 
+### Citation for imputation methods
 
+Broman, K. W. and Sen, S. (2009) **A guide to QTL mapping with R/qtl.**
+
+### Citation for GS methods
