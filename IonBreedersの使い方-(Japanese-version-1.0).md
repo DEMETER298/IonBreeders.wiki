@@ -76,11 +76,11 @@ VariantCallerプラグインで指定したHospotファイルの例 (Hotspot.vcf
 
 　　　　　![5](https://user-images.githubusercontent.com/40309394/54862394-660eaf80-4d7d-11e9-837d-cdcaae078024.png)
  
-(3)  Torrentブラウザの上部にある**`Select Plugins To Run`** ボタンをクリックしてください。
+(3)  Torrentブラウザの上部にある`Select Plugins To Run` ボタンをクリックしてください。
 
 　　　　![6](https://user-images.githubusercontent.com/40309394/54862396-68710980-4d7d-11e9-8b1c-60a429933818.png)
 
-(4) プラグインのリストから **IonBreeders_ABH**を選んでクリックしてください。
+(4) プラグインのリストから `IonBreeders_ABH`を選んでクリックしてください。
 
 ![image](https://user-images.githubusercontent.com/40309394/54862504-6f991700-4d7f-11e9-9eb3-f1562a19bcc6.png)
 
@@ -109,39 +109,47 @@ VariantCallerプラグインで指定したHospotファイルの例 (Hotspot.vcf
 
 ![7](https://user-images.githubusercontent.com/40309394/54862520-a8d18700-4d7f-11e9-877e-2e395f9d8e12.png)
 
-`ABH (markers in rows/samples in columns)`: the CSV output file can be opened in Excel as shown below.
+`list of barcode/sample used` : バーコードとサンプル名の対応(Excelで開くことができます）
+
+`ABH (markers in rows/samples in columns)`: マーカー名が行、サンプル名が列のcsvファイルを出力します。(Excelで開くことができます）
+
+`ABH (markers in columns/samples in rows)`: マーカー名が列、サンプル名が行のcsvファイルを出力します。(Excelで開くことができます）
  
 ![image](https://user-images.githubusercontent.com/40309394/54862533-e9c99b80-4d7f-11e9-926e-8f196be97898.png)
 
-`ABH (R/qtl)`: the CSV output file can be opened in Excel as shown below.
+`ABH (R/qtl)`: R/qtlの入力形式のcsvファイルを出力します。 (両親の遺伝子型情報が与えられた場合のABH出力時のみ出力されます)
 
 ![image](https://user-images.githubusercontent.com/40309394/54862544-082f9700-4d80-11e9-9b20-6c7026f80093.png)
 
-The letters are removed from sample name so that each sample is identified only by unique numbers. 
+サンプル名は元のサンプル名の固有の数値部分のみで出力されます。　
 
 
 
-
-* The output when no parent data are input (reference-based format) appears as shown below:
+* 参照配列を元にした出力
  
 ![8](https://user-images.githubusercontent.com/40309394/54862569-36ad7200-4d80-11e9-9937-86d75bb0e417.png)
 
-The ABH (markers in rows/samples in columns) output file can be opened in Excel as shown below.
+`list of barcode/sample used` : バーコードとサンプル名の対応(Excelで開くことができます）
+
+`ABH (markers in rows/samples in columns)`: マーカー名が行、サンプル名が列のcsvファイルを出力します。(Excelで開くことができます）
+
+`ABH (markers in columns/samples in rows)`: マーカー名が列、サンプル名が行のcsvファイルを出力します。(Excelで開くことができます）
 
 ![image](https://user-images.githubusercontent.com/40309394/54862581-580e5e00-4d80-11e9-9360-fbd3faac9610.png)
 
-The genotype is expressed as reference-type homozygous (Absent), variant homozygous (Homozygous), hetero (Heterozygous), and missing (Nocall).
+遺伝子型が参照配列と同じでホモ型 (Absent), ホモ多型(Homozygous), ヘテロ型(Heterozygous), and 欠失 (Nocall)として出力されます。
 
- If there are two variants at the same site, variant 1 represent Homozygous_1 and variant 2 represent Homozygous_2. Mixed_1_2 indicates that two types of variants were detected in the same position. 
+多数の同じサイトに複数の多型が存在する場合 一つ目の多型型のホモ型である場合：Homozygous_1、二つ目の多型型のホモ型である場合： Homozygous_2. 多型１と多型２のヘテロ型である場合：Mixed_1_2　として表示されます。
+＊本当に複数の多型が存在している場合だけでなく、多型の判定が難しいサイトでよく見られるため、多型の判断が難しいサイトについてはIGVによる目視チェックをおすすめします。
 
-NoCall_0 indicated that no reads were aligned at the site. 
+NoCall_0 はそのサイトにリードがマップされていないことを示しています。
 
-NoCall_X indicate that despite aligning X reads at the site, no variant could be detected.
+NoCall_X はX本のリードがマップされていますが、多型が検出されていないことを示しています。多型検出のパラメーターで多型検出に必要なリード数を10とした場合。10未満のリード数では多型は検出されません。また多型検出が難しい場合（ホモポリマーなど）はリード数が十分あってもNoCallになる場合があります。
  
 
 
 
-## 2-2 IMPUTATION plugin
+## 2-2 IMPUTATIONプラグイン
 
 ### 2-2-1 Function
 
