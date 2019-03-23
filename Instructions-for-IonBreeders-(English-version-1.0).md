@@ -22,11 +22,11 @@ Follow these steps for automatic installation of a plugin from the Torrent Brows
 
 ![1](https://user-images.githubusercontent.com/40309394/54818632-14aee380-4cdd-11e9-845c-7c7d8ac95a1f.png)
   
-2.	In the Plugins tab, click the Install or Upgrade Plugin button: 
+2.	In the Plugins tab, click the **`Install or Upgrade Plugin`** button: 
 
 ![2](https://user-images.githubusercontent.com/40309394/54819228-8fc4c980-4cde-11e9-92ba-1d4b64e70e64.png) 
 
-3.	In the Install or Upgrade Plugin tab, select downloaded zip file, and click Upload and Install.  
+3.	In the **`Install or Upgrade Plugin`** tab, select downloaded zip file, and click **`Upload and Install`**.  
  
 ![3](https://user-images.githubusercontent.com/40309394/54819317-e29e8100-4cde-11e9-91a8-3873b1263a93.png)
 
@@ -58,8 +58,12 @@ Follow these steps for automatic installation of a plugin from the Torrent Brows
 ### 2-1-2 Input file:
 Prepare the genotype data of the parents as a tab-delimited text file (save as .vcf) in the following format. The chromosome name and physical location must match those of the reference and HotSpot used in the VariantCaller plugin.
 
+![genotype_mother](https://user-images.githubusercontent.com/40309394/54862344-d406a700-4d7c-11e9-9f5a-72aaae15a94b.png) mother genotype (mother_input.txt)
 
+![genotype_father](https://user-images.githubusercontent.com/40309394/54862345-d6690100-4d7c-11e9-9f32-83b076fd7dd9.png) father genotype (father_input.txt)
 
+![hotspot_example](https://user-images.githubusercontent.com/40309394/54862343-d10bb680-4d7c-11e9-95ab-408985079718.png)
+ HotSpot file for VariantCaller plugin (Hotspot.vcf)
 
 
 
@@ -69,24 +73,29 @@ Prepare the genotype data of the parents as a tab-delimited text file (save as .
 
 (1) Execute the VairantCaller plugin with the HotSpot specified on the corresponding run report.
 
+
+
 (2) When the VariantCaller plugin is completed, record the serial number (arrow).
 
 
+　　　　　![5](https://user-images.githubusercontent.com/40309394/54862394-660eaf80-4d7d-11e9-837d-cdcaae078024.png)
  
 
-(3) Click the "Select Plugins To Run" button on the top of the Torrent Browser report screen.
+(3) Click the **`Select Plugins To Run`** button on the top of the Torrent Browser report screen.
 
- 
+　　　　![6](https://user-images.githubusercontent.com/40309394/54862396-68710980-4d7d-11e9-8b1c-60a429933818.png)
 
-(4) From the list of plugins, click IonBreeders_ABH.
- 
+(4) From the list of plugins, click **IonBreeders_ABH**.
+
+![IonBreeders_ABH](https://user-images.githubusercontent.com/40309394/54862430-1086d280-4d7e-11e9-9ebf-6f513ede3aac.png)
+
 (5) Set each item on the screen as follows:
 
-Samples: A list of barcode names and sample names of the samples analyzed in the run is displayed.
+`Samples`: A list of barcode names and sample names of the samples analyzed in the run is displayed.
 
-Selected: A list of the selected barcode and sample names is displayed. Select a line in the Samples column and click the “add sample” button to add a new sample.
+`Selected`: A list of the selected barcode and sample names is displayed. Select a line in the Samples column and click the “add sample” button to add a new sample.
 
-VariantCaller ID: Enter the serial number of the VariantCaller plugin execution result confirmed in (2) above.
+`VariantCaller ID`: Enter the serial number of the VariantCaller plugin execution result confirmed in (2) above.
 
 No parent genotype available: Select if you do not have parent genotype data. Reference-based genotype is output in its place.
 Select father genotype file: Select the father genotype file.
