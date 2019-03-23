@@ -331,11 +331,24 @@ When execution is completed, the following items are displayed on the screen.
 
 ### Citation for IonBreeders
 
-Ogiso-Tanaka E, Yabe S and Tanaka T (2019) **IonBreeders: semi-automated bioinformatics plugins toward genomics-assisted breeding.**
+Ogiso-Tanaka E, Yabe S and Tanaka T (2019) 
 
+**IonBreeders: semi-automated bioinformatics plugins toward genomics-assisted breeding.**
+
+
+***
 
 ### Citation for imputation methods
 
 Broman, K. W. and Sen, S. (2009) **A guide to QTL mapping with R/qtl.**
 
+***
+
 ### Citation for GS methods
+
+RR-BLUP:
+
+RKHS:
+
+LASSO:
+
