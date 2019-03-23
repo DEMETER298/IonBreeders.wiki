@@ -87,7 +87,7 @@ Prepare the genotype data of the parents as a tab-delimited text file (save as .
 
 (4) From the list of plugins, click **IonBreeders_ABH**.
 
-![image](https://user-images.githubusercontent.com/40309394/54862479-e8e43a00-4d7e-11e9-9404-a630b29f10fb.png)
+![image](https://user-images.githubusercontent.com/40309394/54862504-6f991700-4d7f-11e9-9eb3-f1562a19bcc6.png)
 
 (5) Set each item on the screen as follows:
 
@@ -116,22 +116,38 @@ Prepare the genotype data of the parents as a tab-delimited text file (save as .
 (6) Output contents
 When execution is completed, the following items are displayed on the screen.
 
-The output when parent data is input (ABH format) appears as shown below.
+* The output when parent data is input (ABH format) appears as shown below.
 
-![image](https://user-images.githubusercontent.com/40309394/54862473-e2ee5900-4d7e-11e9-8353-b2f90270ad02.png)
+![7](https://user-images.githubusercontent.com/40309394/54862520-a8d18700-4d7f-11e9-877e-2e395f9d8e12.png)
 
 `ABH (markers in rows/samples in columns)`: the CSV output file can be opened in Excel as shown below.
  
+![image](https://user-images.githubusercontent.com/40309394/54862533-e9c99b80-4d7f-11e9-926e-8f196be97898.png)
+
 `ABH (R/qtl)`: the CSV output file can be opened in Excel as shown below.
 
-The letters are removed from sample name so that each sample is identified only by unique numbers. 
- 
+![image](https://user-images.githubusercontent.com/40309394/54862544-082f9700-4d80-11e9-9b20-6c7026f80093.png)
 
-The output when no parent data are input (reference-based format) appears as shown below:
+The letters are removed from sample name so that each sample is identified only by unique numbers. 
+
+
+
+
+* The output when no parent data are input (reference-based format) appears as shown below:
  
+![8](https://user-images.githubusercontent.com/40309394/54862569-36ad7200-4d80-11e9-9937-86d75bb0e417.png)
 
 The ABH (markers in rows/samples in columns) output file can be opened in Excel as shown below.
-The genotype is expressed as reference-type homozygous (Absent), variant homozygous (Homozygous), hetero (Heterozygous), and missing (Nocall). If there are two variants at the same site, variant 1 represent Homozygous_1 and variant 2 represent Homozygous_2. Mixed_1_2 indicates that two types of variants were detected in the same position. NoCall_0 indicated that no reads were aligned at the site. NoCall_X indicate that despite aligning X reads at the site, no variant could be detected.
+
+![image](https://user-images.githubusercontent.com/40309394/54862581-580e5e00-4d80-11e9-9360-fbd3faac9610.png)
+
+The genotype is expressed as reference-type homozygous (Absent), variant homozygous (Homozygous), hetero (Heterozygous), and missing (Nocall).
+
+ If there are two variants at the same site, variant 1 represent Homozygous_1 and variant 2 represent Homozygous_2. Mixed_1_2 indicates that two types of variants were detected in the same position. 
+
+NoCall_0 indicated that no reads were aligned at the site. 
+
+NoCall_X indicate that despite aligning X reads at the site, no variant could be detected.
  
 
 
