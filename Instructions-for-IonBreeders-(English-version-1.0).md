@@ -58,11 +58,11 @@ Follow these steps for automatic installation of a plugin from the Torrent Brows
 ### 2-1-2 Input file:
 Prepare the genotype data of the parents as a tab-delimited text file (save as .vcf) in the following format. The chromosome name and physical location must match those of the reference and HotSpot used in the VariantCaller plugin.
 
-![genotype_mother](https://user-images.githubusercontent.com/40309394/54862344-d406a700-4d7c-11e9-9f5a-72aaae15a94b.png) mother genotype (mother_input.txt)
+     ![genotype_mother](https://user-images.githubusercontent.com/40309394/54862344-d406a700-4d7c-11e9-9f5a-72aaae15a94b.png) mother genotype (mother_input.txt)
 
-![genotype_father](https://user-images.githubusercontent.com/40309394/54862345-d6690100-4d7c-11e9-9f32-83b076fd7dd9.png) father genotype (father_input.txt)
+     ![genotype_father](https://user-images.githubusercontent.com/40309394/54862345-d6690100-4d7c-11e9-9f32-83b076fd7dd9.png) father genotype (father_input.txt)
 
-![hotspot_example](https://user-images.githubusercontent.com/40309394/54862343-d10bb680-4d7c-11e9-95ab-408985079718.png)
+     ![hotspot_example](https://user-images.githubusercontent.com/40309394/54862343-d10bb680-4d7c-11e9-95ab-408985079718.png)
  HotSpot file for VariantCaller plugin (Hotspot.vcf)
 
 
