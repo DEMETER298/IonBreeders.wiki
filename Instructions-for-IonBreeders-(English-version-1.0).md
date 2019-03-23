@@ -93,11 +93,12 @@ Prepare the genotype data of the parents as a tab-delimited text file (save as .
 
 `Samples`: A list of barcode names and sample names of the samples analyzed in the run is displayed.
 
-`Selected`: A list of the selected barcode and sample names is displayed. Select a line in the Samples column and click the “add sample” button to add a new sample.
+`Selected`: A list of the selected barcode and sample names is displayed. Select a line in the Samples column and click the `add sample` button to add a new sample.
 
 `VariantCaller ID`: Enter the serial number of the VariantCaller plugin execution result confirmed in (2) above.
 
 `No parent genotype available`: Select if you do not have parent genotype data. Reference-based genotype is output in its place.
+
 `Select father genotype file`: Select the father genotype file.
 
 `Select mother genotype file`: Select the mother's genotype file.
