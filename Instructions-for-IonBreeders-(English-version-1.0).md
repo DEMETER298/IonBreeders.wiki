@@ -1,4 +1,4 @@
-# IonBreeders
+# IonBreeders version 1.0
 Genotyping and genomic selection plugins for the Ion Torrent NGS platform.
 
 
@@ -153,13 +153,19 @@ NoCall_X indicate that despite aligning X reads at the site, no variant could be
 
 
 ## 2-2 IMPUTATION plugin
+
 ### 2-2-1 Function
+
 (1)	Remove non-informative markers, including markers with high missing rates, segregation-distorted markers, and integration of linked markers.
+
 (2)	Remove hetero outputs derived from mis-mapping.
+
 (3)	Impute missing genotypes using neighboring genotypes and the genetic distance of each marker.
+
 (4)	Output the image of the genotype before and after imputation.
 
 2-2-2 Input file:
+
 (1)	Prepare the genotype data of each sample in CSV format as follows; alternatively, the CSV 
 output file (ABH R/qtl) of the ABH plugin can be used.
  
@@ -168,121 +174,157 @@ The genetic distance can be an estimated value.
  
 
 2-2-3 Execution:
+
 (1)	From the list of plugins, click IonBreeders_Imputation.
+
 (2)	Set each item on the screen a shown below.
 
+![image](https://user-images.githubusercontent.com/40309394/54862886-68283c80-4d84-11e9-90c5-c57cb4c92167.png)
  
 Exclude markers with a uniform genotype for all samples.
+
 Exclude markers with a genotyping rate < X% (Enter a value between 0 to 100 as X) 
+
 Exclude samples with less than X% of markers genotyped (Enter a value between 0 and 100 as X)
+
 If more than X% of samples were genotyped, remove the perfectly correlated markers retaining one representative (enter a value between 0 and 100 as X; the default is 70%).
+
 Exclude markers showing a distorted segregation rate with a p-value lower than X (enter a value between 0.0 and 1.0 as X; the default is 0.0000000001).
+
 Exclude markers with a ratio of Hetero calls greater than X% (enter a value between 0 and 100 as X; the default is 50%).
 Impute the genotype based on the selected genetic distance method among four options: imp, argmax, maxmarginal ,or no_dbl_XO (see below for detailed descriptions). 
+
  “2nd imputation” can only be selected when maxmarginal is selected as the genetic distance method. Remove suspicious genotypes by maxmarginal and impute the genotype by argmax. Note that this method is only appropriate for practical breeding purposes and is not recommended for research use.
+
 Output of genotype image : An image of the genotype before and after imputation is output.
 Output file name prefix: Enter the desired file name.
 
 Imputation methods:
 
-imp: a single random imputation is performed using sim.geno.
+`imp`: a single random imputation is performed using sim.geno.
 
-argmax: for each individual, the most probable sequence of genotypes is determined given the observed data (via argmax.geno).
+`argmax`: for each individual, the most probable sequence of genotypes is determined given the observed data (via argmax.geno).
 
-maxmarginal: the conditional genotype probabilities are calculated with calc.genoprob, and the most probable genotype is determined for each marker. This is taken as the imputed genotype if the probability is greater than min.prob; otherwise it is considered as a missing genotype.
+`maxmarginal`: the conditional genotype probabilities are calculated with calc.genoprob, and the most probable genotype is determined for each marker. This is taken as the imputed genotype if the probability is greater than min.prob; otherwise it is considered as a missing genotype.
 
-no_dbl_XO: non-recombinant intervals are filled in; recombinant intervals are left missing.
+`no_dbl_XO`: non-recombinant intervals are filled in; recombinant intervals are left missing.
 (ex: A---A---H---H---A → AAAAA---HHHHH---A).
 
-[reference]
+[citation for imputation methods]
 
 Broman, K. W. and Sen, S. (2009) A guide to QTL mapping with R/qtl.
 
 
 (3)	Output contents
+
 When execution is completed, the following items are displayed on the screen.
  
-genotype data before excluding perfectly correlated markers: Genotype file entered in the plugin screen.
-input file: Genotype file with perfectly lined markers removed.
-output genotype (R/qtl): Genotype data for R/qtl format.
-output genotype (Antmap): Genotype data for Antmap format.
-output genotype list (MAPMAKER): List of marker names
-marker names for MAPMAKER: Genotype data for MapMaker format. Owing to the limit of the number of characters in MapMaker, the marker name is converted to AMPXXXX format from AMP0001.
-genotype image: Image file of the genotype before and after imputation is output.
-output sample list: List of sample names
+`genotype data before excluding perfectly correlated markers`: Genotype file entered in the plugin screen.
+
+`input file`: Genotype file with perfectly lined markers removed.
+
+`output genotype (R/qtl)`: Genotype data for R/qtl format.
+
+`output genotype (Antmap)`: Genotype data for Antmap format.
+
+`output genotype list (MAPMAKER)`: List of marker names
+
+`marker names for MAPMAKER`: Genotype data for MapMaker format. Owing to the limit of the number of characters in MapMaker, the marker name is converted to AMPXXXX format from AMP0001.
+
+`genotype image`: Image file of the genotype before and after imputation is output.
+
+`output sample list`: List of sample names
 
 ## 2-3 GENOMIC SELECTION plugin
 ### 2-3-1 Function
 (1)	Remove non-informative markers such as those with high missing rates and low allele frequencies. Missing genotype are input as the mean value of each marker.
+
 (2)	Predict genetic values from the genotype data by constructing a GS model from the phenotyped and genotyped training population.
 
 2-3-2 Input files
 Prepare the genotype data of the training population and prediction target sample in CSV format as follows:
 
-　AA/AB/BB format (IMPUTATION output)   A/B/H format
+![image](https://user-images.githubusercontent.com/40309394/54862816-71fd7000-4d83-11e9-984d-ea21514f11e7.png)AA/AB/BB format (IMPUTATION output)   
+  
+![image](https://user-images.githubusercontent.com/40309394/54862819-7aee4180-4d83-11e9-938d-cd5c589c781f.png)A/B/H format 
       
 
 
 Prepare the phenotypic data of the training sample as a CSV file in the following format:
  
+![image](https://user-images.githubusercontent.com/40309394/54862840-dae4e800-4d83-11e9-993a-5d2cd9487b20.png)
+
 
 
 3.	Execution:
+
 (1)	From the list of plugins, click IonBreeders_GenomicSelection.
+
 (2)	Set each item on the screen as shown below.
- 
+
+![19](https://user-images.githubusercontent.com/40309394/54862789-0c10e880-4d83-11e9-936f-5eef2a78a383.png)
+
 Add text at the beginning of the sample name: Add the sample name before the sample number.	
+
 Upper limit of fraction of missing data per marker: Enter a value between 0.0 and 1.0; the default in 0.2.
+
 Lower limit of minor allele frequency per marker: Enter a value between 0.0 and 1.0; the default is 0.
-Phenotype: Select the phenotype from the Available Phenotype column.	
-GS Method: Select the method among the options RR-BLUP(GBLUP), RKHS(Gaussian Kernel), LASSO, Linear Model, and Linear Model with Interaction (see description of each method below).
-Genotype input format: Select the input file format from A/B/H or AA/AB/BB; default = AA/AB/BB:IMPUTATION output format.
-Training data (genotype): Select the genotype file for training (CSV format).	
-Training data (phenotype): Select the phenotype file for training (CSV format).		
-Genotype data for prediction: Select the genotype file for prediction (CSV format).
-Add text at the beginning of the output file name: Enter the desired file name.
+
+`Phenotype`: Select the phenotype from the Available Phenotype column.	
+
+`GS Method`: Select the method among the options RR-BLUP(GBLUP), RKHS(Gaussian Kernel), LASSO, Linear Model, and Linear Model with Interaction (see description of each method below).
+
+`Genotype input format`: Select the input file format from A/B/H or AA/AB/BB; default = AA/AB/BB:IMPUTATION output format.
+
+`Training data (genotype)`: Select the genotype file for training (CSV format).	
+
+`Training data (phenotype)`: Select the phenotype file for training (CSV format).		
+
+`Genotype data for prediction`: Select the genotype file for prediction (CSV format).
+
+`Add text at the beginning of the output file name`: Enter the desired file name.
 
 (3)	Output
 When execution is completed, the following items are displayed on the screen.
+
+![20](https://user-images.githubusercontent.com/40309394/54862758-b2a8b980-4d82-11e9-8ba1-0bad5a15b6b6.png)
  
 input files
 
-training_genotype.csv: input training genotype file
+`training_genotype.csv`: input training genotype file
 
-phenotype_training.csv: input training phenotype file
+`phenotype_training.csv`: input training phenotype file
 
-target_genotype.csv: input genotype file for genetic prediction
+`target_genotype.csv`: input genotype file for genetic prediction
 
-Training data (phenotype, tab-delimited): list of phenotypes of the training data.
+`Training data (phenotype, tab-delimited)`: list of phenotypes of the training data.
 
 [Results] 
 
-rice_rootpheno_1_out.csv: output predicted value (CSV file) shown below.
+`rice_rootpheno_1_out.csv`: output predicted value (CSV file) shown below.
  
-
+![image](https://user-images.githubusercontent.com/40309394/54862745-77a68600-4d82-11e9-90a3-5431d575dfbf.png)
 
 **GS METHODS**
 
-RR-BLUP:
+`RR-BLUP`:
 We recommend this method when the trait is controlled by several QTLs with additive effects.
 
-RKHS:
+`RKHS`:
 We recommend this method when the trait is controlled by several QTLs with additive and non-additive (e.g., epistatic) effects.
 
-LASSO:
-We recommend this method when the trait is controlled by only a few or a small number of QTLs with additive effects.
+`LASSO`: We recommend this method when the trait is controlled by only a few or a small number of QTLs with additive effects.
 
-LM:
-We recommend this method when the trait is controlled by a small number of KNOWN QTLs with additive effects.
+`LM`: We recommend this method when the trait is controlled by a small number of KNOWN QTLs with additive effects.
 
-LM with Interaction:
+`LM with Interaction`:
 We recommend this method when the trait is controlled by a small number of known QTLs with interaction effects.
 
 (4)	Output contents
 
 When execution is completed, the following items are displayed on the screen.
  
-
+![image](https://user-images.githubusercontent.com/40309394/54862697-d7506180-4d81-11e9-94f9-f2fbdd9164d0.png)
 
 
 ***
