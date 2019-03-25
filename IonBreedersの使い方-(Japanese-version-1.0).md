@@ -304,23 +304,25 @@ When execution is completed, the following items are displayed on the screen.
 **GSの各手法について**
 
 `RR-BLUP`:
-QTLが複数の相加効果によって
+全てのマーカーに小さな効果(相加効果)があると仮定。多数の遺伝子が関わっている形質であると想定される場合に利用することをお薦めします。
 
 `RKHS`:
-We recommend this method when the trait is controlled by several QTLs with additive and non-additive (e.g., epistatic) effects.
+優性効果やエピスタシスなどの予測に強い。多数の遺伝子が関わっており、相加効果以外が効いている形質であると想定される場合に利用することをお薦めします。
 
-`LASSO`: We recommend this method when the trait is controlled by only a few or a small number of QTLs with additive effects.
 
-`LM`: We recommend this method when the trait is controlled by a small number of KNOWN QTLs with additive effects.
+`LASSO`: 大量のマーカーの中でも少数のマーカーにのみ効果があると仮定。多数のマーカーがあるが少数の遺伝子が関わると想定される場合に利用することをお薦めします。
+
+
+`LM`: 少数のマーカーにのみ効果があると仮定。すでに遺伝子が既知であり、その遺伝子が効果の大半の場合に利用することをお薦めします。
+
 
 `LM with Interaction`:
-We recommend this method when the trait is controlled by a small number of known QTLs with interaction effects.
-
+少数のマーカーにのみ効果があると仮定。すでに遺伝子が既知であり、その遺伝子が効果の大半で相互作用があると想定される場合に利用することをお薦めします。
 
 
 ***
 
-### Citation for IonBreeders
+### こちらの文献を引用してください
 
 Ogiso-Tanaka E, Yabe S and Tanaka T (2019) 
 
