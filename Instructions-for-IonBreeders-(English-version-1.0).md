@@ -265,11 +265,11 @@ Prepare the phenotypic data of the training sample as a CSV file in the followin
 
 ![19](https://user-images.githubusercontent.com/40309394/54862789-0c10e880-4d83-11e9-936f-5eef2a78a383.png)
 
-Add text at the beginning of the sample name: Add the sample name before the sample number.	
+`Add text at the beginning of the sample name`: Add the sample name before the sample number.	
 
-Upper limit of fraction of missing data per marker: Enter a value between 0.0 and 1.0; the default in 0.2.
+`Upper limit of fraction of missing data per marker`: Enter a value between 0.0 and 1.0; the default in 0.2.
 
-Lower limit of minor allele frequency per marker: Enter a value between 0.0 and 1.0; the default is 0.
+`Lower limit of minor allele frequency per marker`: Enter a value between 0.0 and 1.0; the default is 0.
 
 `Phenotype`: Select the phenotype from the Available Phenotype column.	
 
