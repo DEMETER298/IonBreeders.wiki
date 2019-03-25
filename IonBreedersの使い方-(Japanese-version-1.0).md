@@ -198,39 +198,46 @@ Output file name prefix: 出力ファイル名を入力してください。
 
 **Imputationの各手法について**
 
-`imp`: a single random imputation is performed using sim.geno.
+`imp`: 単一ランダム補完(single random imputation)を実行します。隠れマルコフモデルを使用して与えられた遺伝子型から遺伝子型を模倣した結果を用いています。出力される結果に欠測はありません。
 
-`argmax`: for each individual, the most probable sequence of genotypes is determined given the observed data (via argmax.geno).
+`argmax`: 遺伝子型から各個体について最も可能性の高い遺伝子型を補完する。(複数箇所のマーカー情報を使用、Viterbiアルゴリズムを使用) 出力される結果に欠測はありません。
 
-`maxmarginal`: the conditional genotype probabilities are calculated with calc.genoprob, and the most probable genotype is determined for each marker. This is taken as the imputed genotype if the probability is greater than min.prob; otherwise it is considered as a missing genotype.
+`maxmarginal`: 各マーカー遺伝子型の確率はcalc.genoprobで計算され、最も確からしい遺伝子型が決定されます。遺伝子型が間違いであると判定されたマーカーは欠測(-)になります。
 
-`no_dbl_XO`: non-recombinant intervals are filled in; recombinant intervals are left missing.
-(ex: A---A---H---H---A → AAAAA---HHHHH---A).
+`no_dbl_XO`: 組み換えの無いマーカー間の欠測を同じ遺伝子型で埋めます。マーカー間に組み換えがある場所は欠測のまま残ります。
+(例: A---A---H---H---A → AAAAA---HHHHH---A).
+
+*遺伝子型の補完についての注意*
+
+この機能は欠測値を持つ個体を削除せずにマーカー回帰によってラフなゲノムスキャンを実行します。
+信頼性が低いことに注意してください。
+
+使用する際には、欠測の多い個体を排除してから実行してください。
 
 
 
 
 (3)	出力内容
 
-When execution is completed, the following items are displayed on the screen.
+実行が完了すると以下の項目が画面に表示されます。
  
 ![image](https://user-images.githubusercontent.com/40309394/54862934-395e9600-4d85-11e9-877f-e940bf2720f9.png)
 
-`genotype data before excluding perfectly correlated markers`: Genotype file entered in the plugin screen.
+`genotype data before excluding perfectly correlated markers`: 入力した遺伝子型ファイルが表示されます。
 
-`input file`: Genotype file with perfectly lined markers removed.
+`input file`: 完全連鎖マーカーが除去された遺伝子型ファイルが表示されます。
 
-`output genotype (R/qtl)`: Genotype data for R/qtl format.
+`output genotype (R/qtl)`:  R/qtl形式の遺伝子型ファイル (.csv)
 
-`output genotype (Antmap)`: Genotype data for Antmap format.
+`output genotype (Antmap)`: Antmap形式の遺伝子型ファイル (.raw)
 
-`output genotype list (MAPMAKER)`: List of marker names
+`output genotype list (MAPMAKER)`: マーカー名の対応表 (MAPMAKER用)
 
-`marker names for MAPMAKER`: Genotype data for MapMaker format. Owing to the limit of the number of characters in MapMaker, the marker name is converted to AMPXXXX format from AMP0001.
+`marker names for MAPMAKER`: MapMerに対応した形式の遺伝子型ファイル(.raw)。MapMakerではマーカー名の文字数に制限があるため、マーカー名をAMP00Xという名前に変換して出力します。マーカー名の対応は`output genotype list (MAPMAKER)`を参照ください。
 
-`genotype image`: Image file of the genotype before and after imputation is output.
+`genotype image`: 遺伝子型を補完する前と後の遺伝子型イメージ図を出力します。
 
-`output sample list`: List of sample names
+`output sample list`: サンプル名のリスト
 
 ## 2-3 GENOMIC SELECTION プラグイン
 ### 2-3-1 機能
