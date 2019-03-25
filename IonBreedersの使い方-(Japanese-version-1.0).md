@@ -276,7 +276,7 @@ Output file name prefix: 出力ファイル名を入力してください。
 
 * `Phenotype`:  `Available Phenotypes` から予測したい表現型を選択してください。	
 
-`GS Method`: 使用する手法を選択してください。(各手法については下記説明をご覧ください).
+`GS Method`: 使用する手法を以下の5つから選択してください。(各手法については下記説明をご覧ください).
 
 * `Genotype input format`: 遺伝子型の入力形式を A/B/H もしくは AA/AB/BBから選んでください。デフォルトは AA/AB/BB（IMPUTATIONの出力形式）です。
 
