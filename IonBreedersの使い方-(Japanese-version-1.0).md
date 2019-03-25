@@ -276,7 +276,7 @@ Output file name prefix: 出力ファイル名を入力してください。
 
 * `Phenotype`:  `Available Phenotypes` から予測したい表現型を選択してください。	
 
-GS Method: 
+**GS Method: **
 
 使用用する手法を以下の5つから選択してください。(各手法については下記説明をご覧ください).
 
