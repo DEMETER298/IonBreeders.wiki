@@ -12,7 +12,7 @@ IonBreedersは3つのプラグインからできています。このプラグ�
 
 ## インストール
 
-Torrentブラウザのプラグインページから自動でインストールします
+ダウンロードしたzipファイルを指定することで、Torrentブラウザのプラグインページからインストールすることができます。
 
 Torrentブラウザからプラグインを自動でインストールするステップを以下に示します。
 
@@ -151,7 +151,7 @@ NoCall_X はX本のリードがマップされていますが、多型が検出�
 
 ## 2-2 IMPUTATIONプラグイン
 
-### 2-2-1 Function
+### 2-2-1 機能
 
 (1)	Remove non-informative markers, including markers with high missing rates, segregation-distorted markers, and integration of linked markers.
 
@@ -210,7 +210,7 @@ Output file name prefix: Enter the desired file name.
 
 
 
-(3)	Output contents
+(3)	出力内容
 
 When execution is completed, the following items are displayed on the screen.
  
@@ -232,80 +232,79 @@ When execution is completed, the following items are displayed on the screen.
 
 `output sample list`: List of sample names
 
-## 2-3 GENOMIC SELECTION plugin
-### 2-3-1 Function
-(1)	Remove non-informative markers such as those with high missing rates and low allele frequencies. Missing genotype are input as the mean value of each marker.
+## 2-3 GENOMIC SELECTION プラグイン
+### 2-3-1 機能
+(1)	欠測率の高いマーカーや低頻度アリルを除き、欠測値には平均値を代入します。
 
-(2)	Predict genetic values from the genotype data by constructing a GS model from the phenotyped and genotyped training population.
+(2)	トレーニング集団の表現型と遺伝子型からGSモデルを構築し、遺伝子型からgenetic valueを予測します。
 
-2-3-2 Input files
-Prepare the genotype data of the training population and prediction target sample in CSV format as follows:
+2-3-2 入力ファイル
+トレーニング集団と表現型を予測したいターゲットサンプルの遺伝子型を以下の形式(.csv)で入力します:
 
-![image](https://user-images.githubusercontent.com/40309394/54862816-71fd7000-4d83-11e9-984d-ea21514f11e7.png)AA/AB/BB format (IMPUTATION output)   
+![image](https://user-images.githubusercontent.com/40309394/54862816-71fd7000-4d83-11e9-984d-ea21514f11e7.png)AA/AB/BB 形式 (IMPUTATIONプラグインの出力ファイル)   
   
-![image](https://user-images.githubusercontent.com/40309394/54862819-7aee4180-4d83-11e9-938d-cd5c589c781f.png)A/B/H format 
+![image](https://user-images.githubusercontent.com/40309394/54862819-7aee4180-4d83-11e9-938d-cd5c589c781f.png)A/B/H 形式 
       
 
-
-Prepare the phenotypic data of the training sample as a CSV file in the following format:
+トレーニング集団の表現型値を以下の形式(.csv)で入力します:
  
 ![image](https://user-images.githubusercontent.com/40309394/54862840-dae4e800-4d83-11e9-993a-5d2cd9487b20.png)
 
 
 
-3.	Execution:
+3.	実行
 
-(1)	From the list of plugins, click IonBreeders_GenomicSelection.
+(1)	プラグインのリストから IonBreeders_GenomicSelection をクリックします。
 
-(2)	Set each item on the screen as shown below.
+(2)	以下の解析画面の各項目の条件を設定します。
 
 ![19](https://user-images.githubusercontent.com/40309394/54862789-0c10e880-4d83-11e9-936f-5eef2a78a383.png)
 
-Add text at the beginning of the sample name: Add the sample name before the sample number.	
+`Add text at the beginning of the sample name`: サンプル番号の前に付加するサンプル名を入力してください (RIL-と入力した場合、　1 -> RIL-1となります。)	
 
-Upper limit of fraction of missing data per marker: Enter a value between 0.0 and 1.0; the default in 0.2.
+`Upper limit of fraction of missing data per marker`:  欠測率がX以上のマーカーを除きます。0から1の値を入力してください。デフォルト値は0.2です。
 
-Lower limit of minor allele frequency per marker: Enter a value between 0.0 and 1.0; the default is 0.
+`Lower limit of minor allele frequency per marker`: アリル頻度がx以下のマーカーを除きます。0から1の値を入力してください。デフォルト値は0です。
 
-`Phenotype`: Select the phenotype from the Available Phenotype column.	
+`Phenotype`:  `Available Phenotypes` から予測したい表現型を選択してください。	
 
-`GS Method`: Select the method among the options RR-BLUP(GBLUP), RKHS(Gaussian Kernel), LASSO, Linear Model, and Linear Model with Interaction (see description of each method below).
+`GS Method`: 方法を選択してください。RR-BLUP(GBLUP)、RKHS(Gaussian Kernel)、LASSO、Linear Model、Linear Model with Interaction (各手法については下記説明をご覧ください).
 
-`Genotype input format`: Select the input file format from A/B/H or AA/AB/BB; default = AA/AB/BB:IMPUTATION output format.
+`Genotype input format`: 遺伝子型の入力形式を A/B/H もしくは AA/AB/BBから選んでください。デフォルトは AA/AB/BB（IMPUTATIONの出力形式）です。
 
-`Training data (genotype)`: Select the genotype file for training (CSV format).	
+`Training data (genotype)`: トレーニング用の遺伝子型ファイルを入力してください (CSV形式)。
 
-`Training data (phenotype)`: Select the phenotype file for training (CSV format).		
+`Training data (phenotype)`: トレーニング用の表現型ファイルを入力してください (CSV形式)。		
 
-`Genotype data for prediction`: Select the genotype file for prediction (CSV format).
+`Genotype data for prediction`: 予測に用いる遺伝子型ファイルを入力してください (CSV形式)。	
 
-`Add text at the beginning of the output file name`: Enter the desired file name.
+`Add text at the beginning of the output file name`: 出力ファイル名を入力してください。
 
-(3)	Output
-When execution is completed, the following items are displayed on the screen.
+(3)	出力
+実行が完了すると、以下の項目が画面に出力されます。
 
 ![20](https://user-images.githubusercontent.com/40309394/54862758-b2a8b980-4d82-11e9-8ba1-0bad5a15b6b6.png)
  
-input files
+`input files`　：入力したファイルが表示されます。
 
-`training_genotype.csv`: input training genotype file
+`training_genotype.csv`: 入力したトレーニングデータ（遺伝子型）ファイル
 
-`phenotype_training.csv`: input training phenotype file
+`phenotype_training.csv`: 入力したトレーニングデータ（表現型）ファイル
 
-`target_genotype.csv`: input genotype file for genetic prediction
+`target_genotype.csv`: 入力した予測用の遺伝子型ファイル
 
-`Training data (phenotype, tab-delimited)`: list of phenotypes of the training data.
+`Training data (phenotype, tab-delimited)`: トレーニングに使用した表現型ファイル
 
 [Results] 
 
-`rice_rootpheno_1_out.csv`: output predicted value (CSV file) shown below.
+`rice_rootpheno_1_out.csv`: 出力された予測値 (CSV形式).
  
-![image](https://user-images.githubusercontent.com/40309394/54862745-77a68600-4d82-11e9-90a3-5431d575dfbf.png)
+![image](https://user-images.githubusercontent.com/40309394/54862745-77a68600-4d82-11e9-90a3-5431d575dfbf.png)　rice_rootpheno_1_out.csvの内容(例)
 
-**GS METHODS**
+**GSの各手法について**
 
 `RR-BLUP`:
-We recommend this method when the trait is controlled by several QTLs with additive effects.
+QTLが複数の相加効果によって
 
 `RKHS`:
 We recommend this method when the trait is controlled by several QTLs with additive and non-additive (e.g., epistatic) effects.
@@ -317,11 +316,6 @@ We recommend this method when the trait is controlled by several QTLs with addit
 `LM with Interaction`:
 We recommend this method when the trait is controlled by a small number of known QTLs with interaction effects.
 
-(4)	Output contents
-
-When execution is completed, the following items are displayed on the screen.
- 
-![image](https://user-images.githubusercontent.com/40309394/54862697-d7506180-4d81-11e9-94f9-f2fbdd9164d0.png)
 
 
 ***
