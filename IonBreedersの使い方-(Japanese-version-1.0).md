@@ -268,25 +268,25 @@ Output file name prefix: 出力ファイル名を入力してください。
 
 ![19](https://user-images.githubusercontent.com/40309394/54862789-0c10e880-4d83-11e9-936f-5eef2a78a383.png)
 
-`Add text at the beginning of the sample name`: サンプル番号の前に付加するサンプル名を入力してください (RIL-と入力した場合、　1 -> RIL-1となります。)	
+* `Add text at the beginning of the sample name`: サンプル番号の前に付加するサンプル名を入力してください (RIL-と入力した場合、　1 -> RIL-1となります。)	
 
-`Upper limit of fraction of missing data per marker`:  欠測率がX以上のマーカーを除きます。0から1の値を入力してください。デフォルト値は0.2です。
+* `Upper limit of fraction of missing data per marker`:  欠測率がX以上のマーカーを除きます。0から1の値を入力してください。デフォルト値は0.2です。
 
-`Lower limit of minor allele frequency per marker`: アリル頻度がx以下のマーカーを除きます。0から1の値を入力してください。デフォルト値は0です。
+* `Lower limit of minor allele frequency per marker`: アリル頻度がx以下のマーカーを除きます。0から1の値を入力してください。デフォルト値は0です。
 
-`Phenotype`:  `Available Phenotypes` から予測したい表現型を選択してください。	
+* `Phenotype`:  `Available Phenotypes` から予測したい表現型を選択してください。	
 
 `GS Method`: 使用する手法を選択してください。(各手法については下記説明をご覧ください).
 
-`Genotype input format`: 遺伝子型の入力形式を A/B/H もしくは AA/AB/BBから選んでください。デフォルトは AA/AB/BB（IMPUTATIONの出力形式）です。
+* `Genotype input format`: 遺伝子型の入力形式を A/B/H もしくは AA/AB/BBから選んでください。デフォルトは AA/AB/BB（IMPUTATIONの出力形式）です。
 
-`Training data (genotype)`: トレーニング用の遺伝子型ファイルを入力してください (CSV形式)。
+* `Training data (genotype)`: トレーニング用の遺伝子型ファイルを入力してください (CSV形式)。
 
-`Training data (phenotype)`: トレーニング用の表現型ファイルを入力してください (CSV形式)。		
+* `Training data (phenotype)`: トレーニング用の表現型ファイルを入力してください (CSV形式)。		
 
-`Genotype data for prediction`: 予測に用いる遺伝子型ファイルを入力してください (CSV形式)。	
+* `Genotype data for prediction`: 予測に用いる遺伝子型ファイルを入力してください (CSV形式)。	
 
-`Add text at the beginning of the output file name`: 出力ファイル名を入力してください。
+* `Add text at the beginning of the output file name`: 出力ファイル名を入力してください。
 
 (3)	出力
 実行が完了すると、以下の項目が画面に出力されます。
