@@ -330,7 +330,7 @@ When execution is completed, the following items are displayed on the screen.
 
 ***
 
-### Citation for IonBreeders
+### Please cite this article
 
 Ogiso-Tanaka E, Yabe S and Tanaka T (2019) 
 
