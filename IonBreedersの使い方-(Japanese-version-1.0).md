@@ -153,50 +153,50 @@ NoCall_X はX本のリードがマップされていますが、多型が検出�
 
 ### 2-2-1 機能
 
-(1)	Remove non-informative markers, including markers with high missing rates, segregation-distorted markers, and integration of linked markers.
+(1)	欠測率の高いマーカー、分離比が歪んだマーカーおよび完全連鎖マーカーを除きます。
 
-(2)	Remove hetero outputs derived from mis-mapping.
+(2)	ミスマップが原因と考えられるヘテロ率の高いマーカーを除きます。
 
-(3)	Impute missing genotypes using neighboring genotypes and the genetic distance of each marker.
+(3)	各マーカーの遺伝距離に基づいて欠測遺伝子型を補完します。
 
-(4)	Output the image of the genotype before and after imputation.
+(4)	欠測を補完する前と後の遺伝子型のイメージ図を出力します。
 
-### 2-2-2 Input file
+### 2-2-2 入力ファイル
 
-(1)	Prepare the genotype data of each sample in CSV format as follows; alternatively, the CSV 
-output file (ABH R/qtl) of the ABH plugin can be used.
+(1)	CSV形式で遺伝子型ファイルを準備してください。ABHプラグインの出力ファイルはR/qtlの入力ファイルとして使用することができます。
  
-(2)	Prepare the genetic distance as a tab-delimited text file in the following format. 
-The genetic distance can be an estimated value.
+(2)	タブ区切りテキストファイルで遺伝子型ファイルを準備してください。遺伝距離は推定値でも構いません。
  
 
-### 2-2-3 Execution
+### 2-2-3 実行
 
-(1)	From the list of plugins, click IonBreeders_Imputation.
+(1)	プラグインリストから IonBreeders_Imputationをクリックしてください。
 
-(2)	Set each item on the screen a shown below.
+(2)	以下の解析画面が表示されます。設定する内容は以下の通りです。
 
 ![image](https://user-images.githubusercontent.com/40309394/54862886-68283c80-4d84-11e9-90c5-c57cb4c92167.png)
  
-* Exclude markers with a uniform genotype for all samples.
+* Exclude markers with a uniform genotype for all samples：全てのサンプルで同じ遺伝子型のマーカーを除きます。
 
-* Exclude markers with a genotyping rate < X% (Enter a value between 0 to 100 as X) 
+* Exclude markers with a genotyping rate < X% ： ジェノタイピング率がX％以下のマーカーを除きます (0から100の値を入力します) 。
 
-* Exclude samples with less than X% of markers genotyped (Enter a value between 0 and 100 as X)
+* Exclude samples with less than X% of markers genotyped ： ジェノタイピングできたマーカー数の比がX％以下のサンプルを除きます (0から100の値を入力します) 。
 
-* If more than X% of samples were genotyped, remove the perfectly correlated markers retaining one representative (enter a value between 0 and 100 as X; the default is 70%).
+* If more than X% of samples were genotyped, remove the perfectly correlated markers retaining one representative　： ジェノタイピング率がX以上のマーカーについて、完全連鎖マーカーを１つに集約します。ジェノタイピング率がもっとも高いマーカーが残ります (0から100の値を入力します。デフォルト値は70％です) 。
 
-* Exclude markers showing a distorted segregation rate with a p-value lower than X (enter a value between 0.0 and 1.0 as X; the default is 0.0000000001).
+* Exclude markers showing a distorted segregation rate with a p-value lower than X ： p値がX以下の分離比が歪んだマーカーを除きます。 (0から1の値を入力します。 デフォルト値は 0.0000000001です。).
 
-* Exclude markers with a ratio of Hetero calls greater than X% (enter a value between 0 and 100 as X; the default is 50%).
-Impute the genotype based on the selected genetic distance method among four options: imp, argmax, maxmarginal ,or no_dbl_XO (see below for detailed descriptions). 
+* Exclude markers with a ratio of Hetero calls greater than X% ： ヘテロ率がX％以上のマーカーを除きます。  (0から100の値を入力します。デフォルト値は50％です) 。
 
-*  `2nd imputation` can only be selected when maxmarginal is selected as the genetic distance method. Remove suspicious genotypes by maxmarginal and impute the genotype by argmax. Note that this method is only appropriate for practical breeding purposes and is not recommended for research use.
+Impute the genotype based on the selected genetic distance method among four options:
+遺伝距離に基づいて欠測遺伝子型の補完を行います。imp、 argmax、 maxmarginal、 no_dbl_XO の４つの手法から選んでください。 (各方法については以下の説明をご覧ください). 
 
-* `Output of genotype image` : An image of the genotype before and after imputation is output.
-Output file name prefix: Enter the desired file name.
+*  `2nd imputation` ：2回目の補完を実行します。 maxmarginalを選択した場合のみ選ぶことができます。maxmarginalによりミスジェノタイプを除いた後にargaxによる補完を行います。この方法は実用育種で利用することを想定しており、研究目的では使用しないでください。
 
-**Imputation methods:**
+* `Output of genotype image` : 遺伝子型の補完前と後の遺伝子型をイメージ図で出力します。
+Output file name prefix: 出力ファイル名を入力してください。
+
+**Imputationの各手法について**
 
 `imp`: a single random imputation is performed using sim.geno.
 
