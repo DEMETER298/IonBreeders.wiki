@@ -331,17 +331,20 @@ Output file name prefix: 出力ファイル名を入力してください。
 
 
 ***
-# 問い合わせ先
-小木曽映里　博士(理学)  demeter@affrc.go.jp 
-305-8518 茨城県つくば市観音台2-1-2 農業・食品産業技術総合研究機構次世代作物開発研究センター
+# IonBreedersを使ったらこちらを引用してください
+Ogiso-Tanaka E, Yabe S and Tanaka T (2019)
+
+**IonBreeders: semi-automated bioinformatics plugins toward genomics-assisted breeding.**
+
 
 # バージョン情報
 Version 1.0
 
-# IonBreedersの引用文献
-Ogiso-Tanaka E, Yabe S and Tanaka T (2019)
 
-IonBreeders: semi-automated bioinformatics plugins toward genomics-assisted breeding.
+# 問い合わせ先
+小木曽映里　博士(理学)  demeter@affrc.go.jp 
+
+305-8518 茨城県つくば市観音台2-1-2 農業・食品産業技術総合研究機構次世代作物開発研究センター
 
 
 
