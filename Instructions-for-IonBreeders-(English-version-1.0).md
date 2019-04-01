@@ -330,10 +330,33 @@ When execution is completed, the following items are displayed on the screen.
 
 ***
 
-### Please cite this article
+# Author
+Eri Ogiso-Tanaka, Ph.D. demeter@affrc.go.jp
+Institute of Crop Science / National Agriculture and Food Research Organization
+2-1-2, Kannondai, Tsukuba, Ibaraki 305-8518, Japan
 
+# Version
+Version 1.0
+
+# Citing IonBreeders
 Ogiso-Tanaka E, Yabe S and Tanaka T (2019) 
 
 **IonBreeders: semi-automated bioinformatics plugins toward genomics-assisted breeding.**
 
+# License
+NARO NON-COMMERCIAL LICENSE AGREEMENT Version 1.0
 
+This license is for 'Non-Commercial' use of software for IonBreeders.
+
+1. Scientific use of IonBreeders is permitted free of charge.
+2. Modification of IonBreeders is only permitted to the person of downloaded and his colleagues.
+3. The National Agriculture and Food Research Organization (hereinafter referred to as NARO) does not guarantee that defects, errors or malfunction will not occur with respect to IonBreeders.
+4. NARO shall not be responsible or liable for any damage or loss caused or be alleged to be caused, directly or indirectly, by the download and use of IonBreeders.
+5. NARO shall not be obligated to correct or repair the program regardless of the extent, even if there are any defects of malfunctions in IonBreeders.
+6. The copyright and all other rights of IonBreeders belong to NARO.
+7. Selling, renting, re-use of license, or use for business purposes etc. of PED shall not be allowed. For commercial use, license of commercial use is required. Inquiries for such commercial license are directed to demeter@affrc.go.jp.
+8. The IonBreeders may be changed, or the distribution maybe canceled without advance notification.
+9. In case the result obtained using IonBreeders in used for publication in academic journals etc., please refer the publication of IonBreeders and/or acknowledge the use of IonBreeders in the publication.
+
+
+Copyright (C) 2019 National Agriculture and Food Research Organization. All rights reserved.
