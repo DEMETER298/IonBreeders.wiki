@@ -354,9 +354,9 @@ This license is for 'Non-Commercial' use of software for IonBreeders.
 4. NARO shall not be responsible or liable for any damage or loss caused or be alleged to be caused, directly or indirectly, by the download and use of IonBreeders.
 5. NARO shall not be obligated to correct or repair the program regardless of the extent, even if there are any defects of malfunctions in IonBreeders.
 6. The copyright and all other rights of IonBreeders belong to NARO.
-7. Selling, renting, re-use of license, or use for business purposes etc. of PED shall not be allowed. For commercial use, license of commercial use is required. Inquiries for such commercial license are directed to demeter@affrc.go.jp.
+7. Selling, renting, re-use of license, or use for business purposes etc. of IonBreeders shall not be allowed. For commercial use, license of commercial use is required. Inquiries for such commercial license are directed to demeter@affrc.go.jp.
 8. The IonBreeders may be changed, or the distribution maybe canceled without advance notification.
 9. In case the result obtained using IonBreeders in used for publication in academic journals etc., please refer the publication of IonBreeders and/or acknowledge the use of IonBreeders in the publication.
 
 
-Copyright (C) 2019 National Agriculture and Food Research Organization. All rights reserved.
+Copyright (C) 2019 [National Agriculture and Food Research Organization](https://www.naro.affrc.go.jp/english/index.html). All rights reserved.
