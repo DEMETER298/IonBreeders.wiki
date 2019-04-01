@@ -331,16 +331,21 @@ Output file name prefix: 出力ファイル名を入力してください。
 
 
 ***
+# 問い合わせ先
+小木曽映里　博士(理学)  demeter@affrc.go.jp 
+305-8518 茨城県つくば市観音台2-1-2 農業・食品産業技術総合研究機構次世代作物開発研究センター
 
-### こちらの文献を引用してください
+# バージョン情報
+Version 1.0
 
-Ogiso-Tanaka E, Yabe S and Tanaka T (2019) 
+# IonBreedersの引用文献
+Ogiso-Tanaka E, Yabe S and Tanaka T (2019)
 
-**IonBreeders: semi-automated bioinformatics plugins toward genomics-assisted breeding.**
+IonBreeders: semi-automated bioinformatics plugins toward genomics-assisted breeding.
 
 
 
-# プログラムのライセンス(使用許諾)について
+# 使用許諾
 IonBreedersソフトウェア(以下、本ソフトウェア)の利用は、非商用に限ります。
 1. 研究目的での使用は無料で利用可能です。
 2. IonBreedersの著作権は国立研究開発法人農業・食品産業技術総合研究機構(NARO)に帰属します。
