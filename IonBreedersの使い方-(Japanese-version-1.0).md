@@ -331,7 +331,7 @@ Output file name prefix: 出力ファイル名を入力してください。
 
 
 ***
-# IonBreedersを使ったらこちらを引用してください
+# こちらを引用してください
 Ogiso-Tanaka E, Yabe S and Tanaka T (2019)
 
 **IonBreeders: semi-automated bioinformatics plugins toward genomics-assisted breeding.**
