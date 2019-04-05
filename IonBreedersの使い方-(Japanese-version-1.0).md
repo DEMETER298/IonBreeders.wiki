@@ -5,9 +5,9 @@ IonTorrentのTorrentSuite上で動作するジェノタイピングとゲノム�
 
 ## プラグインのダウンロード
  
-IonBreedersは3つのプラグインからできています。このプラグインは圧縮ファイル(zip形式)で、Githubの最新のproject pateからダウンロードすることができます。
+IonBreedersは3つのプラグインからできています。このプラグインは圧縮ファイル(zip形式)で、Githubの最新のCodeページからダウンロードすることができます。
 
-圧縮ファイル名はそれぞれ、IonBreeders_ABH.zip、 IonBreeders_Imputation.zip、 IonBreeders_GenomicSelection.zipの３つです。
+ダンロードに必要なファイル名それぞれ、IonBreeders_ABH.zip、 IonBreeders_Imputation.zip、 IonBreeders_GenomicSelection.zipの３つです。
 
 
 ## インストール
