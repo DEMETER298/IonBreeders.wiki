@@ -59,7 +59,8 @@ Torrentブラウザからプラグインを自動でインストールするス�
 
 染色体もしくはScaffold番号、物理位置、任意のマーカー名、リファレンスの塩基、母親もしくは父親の塩基配列をタブ区切りで以下のように作成します。
 
-＊母親おおよび父親で指定するマーカーは、全てHotspotファイルで指定されたマーカーである必要があります。
+＊母親および父親で指定するマーカーは、Hotspotファイルで指定されたマーカーである必要があります。
+
 ![genotype_mother](https://user-images.githubusercontent.com/40309394/54862344-d406a700-4d7c-11e9-9f5a-72aaae15a94b.png) 母親の遺伝子型ファイルの例 (mother_input.txt)
 
 ![genotype_father](https://user-images.githubusercontent.com/40309394/54862345-d6690100-4d7c-11e9-9f32-83b076fd7dd9.png) 父親の遺伝子型ファイルの例 (father_input.txt)
