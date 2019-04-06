@@ -65,6 +65,8 @@ Torrentブラウザからプラグインを自動でインストールするス�
 
 ![genotype_father](https://user-images.githubusercontent.com/40309394/54862345-d6690100-4d7c-11e9-9f32-83b076fd7dd9.png) 父親の遺伝子型ファイルの例 (father_input.txt)
 
+VariantCallerプラグインで指定するHotspotファイルは、染色体もしくはScaffold番号、物理位置、任意のマーカー名、リファレンスの塩基、変異型の塩基をタブ区切りで以下のように作成します。同じポジションに複数の変異がある場合（多塩基置換:MNP)は、マーカー名が重複しないように複数の行に分けて多型を記載してください。
+
 ![hotspot_example](https://user-images.githubusercontent.com/40309394/54862343-d10bb680-4d7c-11e9-95ab-408985079718.png)
 VariantCallerプラグインで指定したHospotファイルの例 (Hotspot.vcf)
 
