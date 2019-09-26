@@ -1,14 +1,13 @@
-Welcome to the IonBreeders wiki!
-
 ### Instructions for IonBreeders (English version 1.0)
 
 [ABH plugin](https://github.com/DEMETER298/IonBreeders_ABH)
 
+[IMPUTATIONプラグイン](https://github.com/DEMETER298/IonBreeders_IMPUTATION)
+
 [GENOMIC PREDICTION plugin](https://github.com/DEMETER298/IonBreeders_GenomicSelection)
 
 
-### Instructions for IonBreeders (Japanese version 1.0) 
-IonBreedersの使い方 日本語版 ver.1.0 
+### IonBreedersの使い方 日本語版 ver.1.0 
 
 [ABHプラグイン](https://github.com/DEMETER298/IonBreeders_ABH/wiki)
 
