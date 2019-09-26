@@ -2,7 +2,7 @@ Welcome to the IonBreeders wiki!
 
 [Instructions for IonBreeders (English version 1.0)]
 
-ABH plugin (https://github.com/DEMETER298/IonBreeders_ABH)
+[ABH plugin](https://github.com/DEMETER298/IonBreeders_ABH)
 
 IMPUTATION plugin (https://github.com/DEMETER298/IonBreeders_IMPUTATION)
 
