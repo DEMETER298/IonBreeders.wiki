@@ -7,7 +7,7 @@
 [GENOMIC PREDICTION plugin](https://github.com/DEMETER298/IonBreeders_GenomicSelection)
 
 
-### IonBreedersの使い方 日本語版 ver.1.0 
+### IonBreedersの使い方 (日本語版 ver.1.0)
 
 [ABHプラグイン](https://github.com/DEMETER298/IonBreeders_ABH/wiki)
 
