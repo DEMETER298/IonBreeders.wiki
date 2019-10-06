@@ -2,7 +2,7 @@
 
 [ABH plugin](https://github.com/DEMETER298/IonBreeders_ABH)
 
-[IMPUTATIONプラグイン](https://github.com/DEMETER298/IonBreeders_IMPUTATION)
+[IMPUTATION plugin](https://github.com/DEMETER298/IonBreeders_IMPUTATION)
 
 [GENOMIC PREDICTION plugin](https://github.com/DEMETER298/IonBreeders_GenomicSelection)
 
