@@ -67,7 +67,8 @@ IonBreedersソフトウェアの利用は、非商用に限ります。
 
 
 （C）2019年 国立研究開発法人農業・食品産業技術総合研究機構(NARO)が著作権を有しています
-農研機構職務作成プログラム（機構-V03)  
+* このプログラムは農研機構職務作成プログラム（機構-V03)として登録されています  
 ABH plugin:小木曽  
 IMPUTATION plugin:小木曽  
 GenomicPrediction plugin:矢部  
+VCF2ABH: 田中
