@@ -6,7 +6,7 @@
 
 [GENOMIC PREDICTION plugin](https://github.com/DEMETER298/IonBreeders_GenomicSelection)
 
-＊Sample genotype file can be downloaded from　[main page](https://github.com/DEMETER298/IonBreeders).
+＊[Sample genotype](https://github.com/DEMETER298/IonBreeders) file can be downloaded from main page.
 
 ### IonBreedersの使い方 (日本語版 ver.1.0)
 
