@@ -6,7 +6,7 @@
 
 [GENOMIC PREDICTION plugin](https://github.com/DEMETER298/IonBreeders_GenomicSelection)
 
-＊[Sample genotype](https://github.com/DEMETER298/IonBreeders) file can be downloaded from main page.
+＊[Sample genotype](https://github.com/DEMETER298/IonBreeders)(ABH format) file can be downloaded from main page. ABH format file can use IMPUTATION and GENOMIC PREDICTION plugins as input file.
 
 ### IonBreedersの使い方 (日本語版 ver.1.0)
 
