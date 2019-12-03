@@ -18,6 +18,10 @@
 
 ＊テストデータ(ABH形式)は[こちらから](https://github.com/DEMETER298/IonBreeders)ダウンロードしてください。IMPUTATIONおよびGENOMIC PREDICTIONプラグインの入力ファイルとして使用できます。
 
+### 他のNGS(イルミナ等）のデータを使用するための形式変換スクリプト
+VCF2ABH: マルチサンプルVCFファイルからABH形式のファイルを作成します 
+[Instruction manual](https://github.com/DEMETER298/genotyping_illumina)  
+
 
 # こちらを引用してください
 
