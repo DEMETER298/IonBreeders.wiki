@@ -6,6 +6,7 @@
 
 [GENOMIC PREDICTION plugin](https://github.com/DEMETER298/IonBreeders_GenomicSelection)
 
+Sample genotype file can be downloaded from　[main page.](Sample genotype file can be downloaded from )
 
 ### IonBreedersの使い方 (日本語版 ver.1.0)
 
@@ -15,8 +16,7 @@
 
 [GENOMIC PREDICTIONプラグイン](https://github.com/DEMETER298/IonBreeders_GenomicSelection/wiki)
 
-
-
+ABHフォーマットの遺伝子型テストデータは[こちらから](https://github.com/DEMETER298/IonBreeders)ダウンロードしてください。IMPUTATIONおよびGENOMIC PREDICTIONプラグインの入力ファイルとして使用する形式です。
 
 
 # こちらを引用してください
