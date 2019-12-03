@@ -16,7 +16,7 @@
 
 [GENOMIC PREDICTIONプラグイン](https://github.com/DEMETER298/IonBreeders_GenomicSelection/wiki)
 
-＊ABHフォーマットの遺伝子型テストデータは[こちらから](https://github.com/DEMETER298/IonBreeders)ダウンロードしてください。IMPUTATIONおよびGENOMIC PREDICTIONプラグインの入力ファイルとして使用する形式です。
+＊テストデータ(ABH形式)は[こちらから](https://github.com/DEMETER298/IonBreeders)ダウンロードしてください。IMPUTATIONおよびGENOMIC PREDICTIONプラグインの入力ファイルとして使用する形式です。
 
 
 # こちらを引用してください
