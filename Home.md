@@ -1,20 +1,20 @@
-### Instructions for IonBreeders (English version 1.0)
+### Instructions for IonBreeders (English version)
 
-[ABH plugin](https://github.com/DEMETER298/IonBreeders_ABH)
+[ABH plugin](https://github.com/DEMETER298/IonBreeders_ABH)(ver.1.01)
 
-[IMPUTATION plugin](https://github.com/DEMETER298/IonBreeders_IMPUTATION)
+[IMPUTATION plugin](https://github.com/DEMETER298/IonBreeders_IMPUTATION) (ver.1.01)
 
-[GENOMIC PREDICTION plugin](https://github.com/DEMETER298/IonBreeders_GenomicSelection)
+[GENOMIC PREDICTION plugin](https://github.com/DEMETER298/IonBreeders_GenomicSelection) (ver.1.0)
 
 ＊[Sample genotype](https://github.com/DEMETER298/IonBreeders)(ABH format) file can be downloaded from main page. ABH format file can use IMPUTATION and GENOMIC PREDICTION plugins as input file.
 
-### IonBreedersの使い方 (日本語版 ver.1.0)
+### IonBreedersの使い方 (日本語版)
 
-[ABHプラグイン](https://github.com/DEMETER298/IonBreeders_ABH/wiki)
+[ABHプラグイン](https://github.com/DEMETER298/IonBreeders_ABH/wiki)(ver.1.01)
 
-[IMPUTATIONプラグイン](https://github.com/DEMETER298/IonBreeders_IMPUTATION/wiki)
+[IMPUTATIONプラグイン](https://github.com/DEMETER298/IonBreeders_IMPUTATION/wiki)(ver.1.01)
 
-[GENOMIC PREDICTIONプラグイン](https://github.com/DEMETER298/IonBreeders_GenomicSelection/wiki)
+[GENOMIC PREDICTIONプラグイン](https://github.com/DEMETER298/IonBreeders_GenomicSelection/wiki)(ver.1.01)
 
 ＊テストデータ(ABH形式)は[こちらから](https://github.com/DEMETER298/IonBreeders)ダウンロードしてください。IMPUTATIONおよびGENOMIC PREDICTIONプラグインの入力ファイルとして使用できます。
 
