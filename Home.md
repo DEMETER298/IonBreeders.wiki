@@ -33,7 +33,7 @@ Breeding Science (in submit)
 # 問い合わせ先
 小木曽映里　博士(理学)  
 
-demeter@affrc.go.jp 
+demeter298(at)gmail.com
 
 305-8518 茨城県つくば市観音台2-1-2 
 
